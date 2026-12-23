@@ -42,7 +42,6 @@
   "url": "https://www.lytrag.org/",
   "email": "contact@lytrag.org",
   "founder": [
-    { "@type": "Person", "name": "Abdoulaye Traoré" },
     { "@type": "Person", "name": "Amadou Ly" }
   ],
   "address": {
@@ -373,7 +372,7 @@
           <h2 id="apropos-title">L'Allemagne et la Guinée, réunies pour vous</h2>
           <p class="lead">LytraG est né d'une conviction simple : mettre l'expertise numérique au service du développement de la Guinée. Notre groupe relie deux pays – <strong>LytraG-System en Allemagne</strong> (service informatique) et <strong>LytraG en Guinée</strong> – pour offrir des solutions fiables, modernes et accessibles à tous.</p>
           <ul class="checklist">
-            <li><strong>Fondateurs :</strong> Abdoulaye Traoré &amp; Amadou Ly.</li>
+            <li><strong>Fondateur :</strong> Amadou Ly.</li>
             <li><strong>Expertise IT allemande :</strong> rigueur et fiabilité au service de la Guinée.</li>
             <li><strong>Ancrage local :</strong> une équipe à Conakry, proche du terrain et de ses réalités.</li>
             <li><strong>Vision long terme :</strong> une plateforme guinéenne pensée pour grandir à l'international.</li>
@@ -482,7 +481,7 @@
         <details class="faq-item">
           <summary>Quel est le lien entre LytraG et l'Allemagne ?</summary>
           <div class="faq-item__body">
-            <p>LytraG relie deux pays : <a href="https://lytrag.com" target="_blank" rel="noopener">LytraG-System en Allemagne</a> (lytrag.com), un service informatique professionnel, et LytraG en Guinée (lytrag.org). C'est l'expertise IT allemande mise au service de la Guinée et de son développement numérique. Les fondateurs sont Abdoulaye Traoré et Amadou Ly.</p>
+            <p>LytraG relie deux pays : <a href="https://lytrag.com" target="_blank" rel="noopener">LytraG-System en Allemagne</a> (lytrag.com), un service informatique professionnel, et LytraG en Guinée (lytrag.org). C'est l'expertise IT allemande mise au service de la Guinée et de son développement numérique. Le fondateur est Amadou Ly.</p>
           </div>
         </details>
       </div>
@@ -552,7 +551,7 @@
     </div>
 
     <div class="site-footer__bar">
-      <span>© 2026 LytraG · Fondateurs Abdoulaye Traoré &amp; Amadou Ly</span>
+      <span>© 2026 LytraG · Fondateur Amadou Ly</span>
       <nav aria-label="Langue">
         <a href="/" aria-current="true">FR</a>
         <span class="is-disabled" aria-disabled="true">EN</span>
